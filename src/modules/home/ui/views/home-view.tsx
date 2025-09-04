@@ -2,7 +2,7 @@
 
 export const HomeView = () => {
     return (
-        <div>
+        <div className="bg-amber-200">
             Home view
         </div>
     )

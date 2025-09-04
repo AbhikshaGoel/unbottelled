@@ -60,10 +60,11 @@ export const DashboardSidedbar = () => {
       <SidebarHeader className="text-sidebar-accent-foreground">
         <Link href="/" className="flex items-center gap-2 px-2 pt-2">
           <Image
-            src="/unbottled_logo.jpeg"
+            src="/unbottled_logo.jpg"
             alt="Aether.AI"
-            height={36}
-            width={36}
+            height={48}
+            width={48}
+            className="m-1 rounded-full"
           />
           <p className="text-2xl font-semibold">Unbottelled</p>
         </Link>
